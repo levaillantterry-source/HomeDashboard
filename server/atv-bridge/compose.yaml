@@ -1,0 +1,12 @@
+services:
+  atv-bridge:
+    build: .
+    container_name: atv-bridge
+    # Réseau de l'hôte : nécessaire pour la découverte mDNS et le protocole Companion de l'Apple TV
+    network_mode: host
+    # ATV_HOST et API_TOKEN, fichier en chmod 600
+    env_file: .env
+    volumes:
+      # Identifiants d'association avec l'Apple TV
+      - ./data:/data
+    restart: unless-stopped
