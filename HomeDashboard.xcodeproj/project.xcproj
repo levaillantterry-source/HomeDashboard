@@ -53,7 +53,7 @@
         "ENABLE_PREVIEWS": "YES",
         "ENABLE_USER_SELECTED_FILES": "readonly",
         "GENERATE_INFOPLIST_FILE": "YES",
-        "INFOPLIST_FILE": "MyApp/Info.plist",
+        "INFOPLIST_FILE": "HomeDashboard/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "HomeDashboard",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.utilities",
         "INFOPLIST_KEY_NSHomeKitUsageDescription": "Le dashboard affiche et contrôle les accessoires et scènes de ta maison.",
